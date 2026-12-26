@@ -1,6 +1,6 @@
 [package]
 name = "oneclient_app"
-description = "OneClient Freya App"
+description = "Dusk Minecraft launcher"
 version = { workspace = true }
 license = { workspace = true }
 edition = { workspace = true }
@@ -97,13 +97,13 @@ windows = { version = "=0.62.2", features = [
 winresource = "=0.1.31"
 
 [package.metadata.packager]
-product-name = "OneClient"
-identifier = "org.polyfrost.OneClient"
+product-name = "Dusk"
+identifier = "org.gdslash.Dusk"
 category = "Game"
-publisher = "Polyfrost Inc."
-copyright = "© 2026 Polyfrost Inc."
-homepage = "https://polyfrost.org/projects/oneclient"
-long-description = "Next-generation open source Minecraft launcher"
+publisher = "GDSlash"
+copyright = "© 2026 GDSlash; based on work by Polyfrost contributors"
+homepage = "https://github.com/GDSlash/Dusk"
+long-description = "Dusk is an open-source Minecraft launcher and client."
 formats = ["nsis", "app", "dmg", "deb", "appimage"]
 binaries = [{ path = "oneclient_app", main = true }]
 icons = [
