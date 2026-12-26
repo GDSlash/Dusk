@@ -50,3 +50,13 @@ Contributions and feedback will be welcome as the project develops. Please check
 ## License
 
 Dusk is distributed under the GNU General Public License v3.0. It builds on the work of Polyfrost and its contributors; retain the upstream copyright and license notices in source files.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=gdslash%2Fdusk&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gdslash/dusk&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gdslash/dusk&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=gdslash/dusk&type=date&legend=top-left" />
+ </picture>
+</a>
